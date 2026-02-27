@@ -1,0 +1,272 @@
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/obj/Debug/net8.0-windows/SewingProduction.csproj.AssemblyReference.cache
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/obj/Debug/net8.0-windows/SewingProduction.GeneratedMSBuildEditorConfig.editorconfig
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/obj/Debug/net8.0-windows/SewingProduction.AssemblyInfoInputs.cache
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/obj/Debug/net8.0-windows/SewingProduction.AssemblyInfo.cs
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/obj/Debug/net8.0-windows/SewingProduction.csproj.CoreCompileInputs.cache
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/Resources/logo.png
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/SewingProduction
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/SewingProduction.deps.json
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/SewingProduction.runtimeconfig.json
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/SewingProduction.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/SewingProduction.pdb
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/Azure.Core.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/Azure.Identity.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/Microsoft.Bcl.AsyncInterfaces.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/Microsoft.Data.SqlClient.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/Microsoft.Identity.Client.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/Microsoft.Identity.Client.Extensions.Msal.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/Microsoft.Identity.Client.NativeInterop.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/Microsoft.IdentityModel.Abstractions.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/Microsoft.IdentityModel.Logging.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/Microsoft.IdentityModel.Protocols.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/Microsoft.IdentityModel.Tokens.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/Microsoft.SqlServer.Server.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/Microsoft.Web.WebView2.Core.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/Microsoft.Web.WebView2.WinForms.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/Microsoft.Web.WebView2.Wpf.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/System.IdentityModel.Tokens.Jwt.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/System.Memory.Data.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/System.Runtime.Caching.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/de/Microsoft.Data.SqlClient.resources.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/es/Microsoft.Data.SqlClient.resources.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/fr/Microsoft.Data.SqlClient.resources.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/it/Microsoft.Data.SqlClient.resources.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/ja/Microsoft.Data.SqlClient.resources.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/ko/Microsoft.Data.SqlClient.resources.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/pt-BR/Microsoft.Data.SqlClient.resources.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/ru/Microsoft.Data.SqlClient.resources.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/zh-Hans/Microsoft.Data.SqlClient.resources.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/zh-Hant/Microsoft.Data.SqlClient.resources.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/runtimes/unix/lib/net8.0/Microsoft.Data.SqlClient.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/runtimes/win/lib/net8.0/Microsoft.Data.SqlClient.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/runtimes/win-arm/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/runtimes/win-arm64/native/msalruntime_arm64.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/runtimes/win-x64/native/msalruntime.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/runtimes/win-x86/native/msalruntime_x86.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/runtimes/win-arm64/native/WebView2Loader.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/runtimes/win-x64/native/WebView2Loader.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/runtimes/win-x86/native/WebView2Loader.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/runtimes/win/lib/net8.0/System.Diagnostics.EventLog.Messages.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/bin/Debug/net8.0-windows/runtimes/win/lib/net8.0/System.Runtime.Caching.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/obj/Debug/net8.0-windows/SewingPr.0855BE24.Up2Date
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/obj/Debug/net8.0-windows/SewingProduction.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/obj/Debug/net8.0-windows/refint/SewingProduction.dll
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/obj/Debug/net8.0-windows/SewingProduction.pdb
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/obj/Debug/net8.0-windows/SewingProduction.genruntimeconfig.cache
+/Users/onetime/Desktop/ekzamendemo claude/SewingProduction/obj/Debug/net8.0-windows/ref/SewingProduction.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\Resources\logo.png
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\SewingProduction.exe
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\SewingProduction.deps.json
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\SewingProduction.runtimeconfig.json
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\SewingProduction.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\SewingProduction.pdb
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Identity.Client.NativeInterop.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-arm64\native\msalruntime_arm64.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-x64\native\msalruntime.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-x86\native\msalruntime_x86.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Runtime.Caching.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.csproj.AssemblyReference.cache
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.AssemblyInfoInputs.cache
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.AssemblyInfo.cs
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.csproj.CoreCompileInputs.cache
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\obj\Debug\net8.0-windows\SewingPr.0855BE24.Up2Date
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\obj\Debug\net8.0-windows\refint\SewingProduction.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.pdb
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.genruntimeconfig.cache
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\obj\Debug\net8.0-windows\ref\SewingProduction.dll
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.AccessoriesListForm.resources
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.BaseRoleForm.resources
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.FabricsListForm.resources
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.LoginForm.resources
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.NewOrderForm.resources
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.OrderDetailForm.resources
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.OrdersListForm.resources
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.ProductEditForm.resources
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.RegisterForm.resources
+C:\Users\Max\Documents\ProjectsV\ekzamendemo claude\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.csproj.GenerateResource.cache
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\Resources\logo.png
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\SewingProduction.exe
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\SewingProduction.deps.json
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\SewingProduction.runtimeconfig.json
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\SewingProduction.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\SewingProduction.pdb
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Identity.Client.NativeInterop.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-arm64\native\msalruntime_arm64.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-x64\native\msalruntime.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-x86\native\msalruntime_x86.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Runtime.Caching.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.csproj.AssemblyReference.cache
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.AccessoriesListForm.resources
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.BaseRoleForm.resources
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.FabricsListForm.resources
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.LoginForm.resources
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.NewOrderForm.resources
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.OrderDetailForm.resources
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.OrdersListForm.resources
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.ProductEditForm.resources
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.RegisterForm.resources
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.csproj.GenerateResource.cache
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.AssemblyInfoInputs.cache
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.AssemblyInfo.cs
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.csproj.CoreCompileInputs.cache
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\obj\Debug\net8.0-windows\SewingPr.0855BE24.Up2Date
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\obj\Debug\net8.0-windows\refint\SewingProduction.dll
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.pdb
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.genruntimeconfig.cache
+C:\Users\Max\Documents\ProjectsV\projekzforgpt_fixed_final_ui\SewingProduction\obj\Debug\net8.0-windows\ref\SewingProduction.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\Resources\logo.png
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\SewingProduction.exe
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\SewingProduction.deps.json
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\SewingProduction.runtimeconfig.json
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\SewingProduction.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\SewingProduction.pdb
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Identity.Client.NativeInterop.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-arm64\native\msalruntime_arm64.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-x64\native\msalruntime.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-x86\native\msalruntime_x86.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Runtime.Caching.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.csproj.AssemblyReference.cache
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.AccessoriesListForm.resources
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.BaseRoleForm.resources
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.FabricsListForm.resources
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.LoginForm.resources
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.NewOrderForm.resources
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.OrderDetailForm.resources
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.OrdersListForm.resources
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.ProductEditForm.resources
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.RegisterForm.resources
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.csproj.GenerateResource.cache
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.AssemblyInfoInputs.cache
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.AssemblyInfo.cs
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.csproj.CoreCompileInputs.cache
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\obj\Debug\net8.0-windows\SewingPr.0855BE24.Up2Date
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\obj\Debug\net8.0-windows\refint\SewingProduction.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.pdb
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.genruntimeconfig.cache
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\obj\Debug\net8.0-windows\ref\SewingProduction.dll
+C:\Users\vladklm\Desktop\SEWINGDEMOKL\SewingProduction\obj\Debug\net8.0-windows\SewingProduction.Forms.ManagerForm.resources

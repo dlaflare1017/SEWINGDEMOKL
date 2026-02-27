@@ -1,0 +1,475 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\model\\trim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\model\\trim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\model\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\model\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\model\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\model\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\model\\fabricstock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\model\\fabricstock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\model\\accessorystock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\model\\accessorystock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\model\\accessory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\model\\accessory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\forms\\producteditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\forms\\producteditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\forms\\accessorieslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\forms\\accessorieslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\forms\\accessoryeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\forms\\accessoryeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\forms\\baseroleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\forms\\baseroleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\forms\\customerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\forms\\customerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\forms\\directorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\forms\\directorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\forms\\fabriceditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\forms\\fabriceditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\forms\\fabricslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\forms\\fabricslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\forms\\managerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\forms\\managerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\forms\\neworderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\forms\\neworderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\forms\\orderdetailform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\forms\\orderdetailform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\forms\\orderslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\forms\\orderslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\forms\\orderslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\forms\\orderslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\forms\\productconstructorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\forms\\productconstructorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\forms\\productslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\forms\\productslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\forms\\producteditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\forms\\producteditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|c:\\users\\vladklm\\desktop\\sewingdemokl\\sewingproduction\\forms\\productconstructorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|SewingProduction\\SewingProduction.csproj|solutionrelative:sewingproduction\\forms\\productconstructorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Program.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Program.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Program.cs",
+              "RelativeToolTip": "SewingProduction\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:46:47.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Model\\User.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Model\\User.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Model\\User.cs",
+              "RelativeToolTip": "SewingProduction\\Model\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:46:46.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Trim.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Model\\Trim.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Model\\Trim.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Model\\Trim.cs",
+              "RelativeToolTip": "SewingProduction\\Model\\Trim.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:46:45.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Model\\Product.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Model\\Product.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Model\\Product.cs",
+              "RelativeToolTip": "SewingProduction\\Model\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:46:44.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Model\\OrderItem.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Model\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Model\\OrderItem.cs",
+              "RelativeToolTip": "SewingProduction\\Model\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:46:44.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Model\\Order.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Model\\Order.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Model\\Order.cs",
+              "RelativeToolTip": "SewingProduction\\Model\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:46:43.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FabricStock.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Model\\FabricStock.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Model\\FabricStock.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Model\\FabricStock.cs",
+              "RelativeToolTip": "SewingProduction\\Model\\FabricStock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:46:41.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AccessoryStock.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Model\\AccessoryStock.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Model\\AccessoryStock.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Model\\AccessoryStock.cs",
+              "RelativeToolTip": "SewingProduction\\Model\\AccessoryStock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:46:40.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Accessory.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Model\\Accessory.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Model\\Accessory.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Model\\Accessory.cs",
+              "RelativeToolTip": "SewingProduction\\Model\\Accessory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:46:38.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductEditForm.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\ProductEditForm.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Forms\\ProductEditForm.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\ProductEditForm.cs",
+              "RelativeToolTip": "SewingProduction\\Forms\\ProductEditForm.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAcwIkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:44:24.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AccessoriesListForm.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\AccessoriesListForm.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Forms\\AccessoriesListForm.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\AccessoriesListForm.cs",
+              "RelativeToolTip": "SewingProduction\\Forms\\AccessoriesListForm.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:44:16.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AccessoryEditForm.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\AccessoryEditForm.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Forms\\AccessoryEditForm.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\AccessoryEditForm.cs",
+              "RelativeToolTip": "SewingProduction\\Forms\\AccessoryEditForm.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAcwIYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:43:58.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BaseRoleForm.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\BaseRoleForm.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Forms\\BaseRoleForm.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\BaseRoleForm.cs",
+              "RelativeToolTip": "SewingProduction\\Forms\\BaseRoleForm.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:43:55.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FabricEditForm.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\FabricEditForm.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Forms\\FabricEditForm.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\FabricEditForm.cs",
+              "RelativeToolTip": "SewingProduction\\Forms\\FabricEditForm.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAcwKMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:43:29.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FabricsListForm.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\FabricsListForm.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Forms\\FabricsListForm.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\FabricsListForm.cs",
+              "RelativeToolTip": "SewingProduction\\Forms\\FabricsListForm.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:43:25.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\LoginForm.cs",
+              "RelativeToolTip": "SewingProduction\\Forms\\LoginForm.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:43:21.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "NewOrderForm.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\NewOrderForm.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Forms\\NewOrderForm.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\NewOrderForm.cs",
+              "RelativeToolTip": "SewingProduction\\Forms\\NewOrderForm.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAIwIkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:42:51.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OrderDetailForm.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\OrderDetailForm.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Forms\\OrderDetailForm.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\OrderDetailForm.cs",
+              "RelativeToolTip": "SewingProduction\\Forms\\OrderDetailForm.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:42:46.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OrdersListForm.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\OrdersListForm.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Forms\\OrdersListForm.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\OrdersListForm.cs",
+              "RelativeToolTip": "SewingProduction\\Forms\\OrdersListForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:42:43.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DirectorForm.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\DirectorForm.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Forms\\DirectorForm.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\DirectorForm.cs",
+              "RelativeToolTip": "SewingProduction\\Forms\\DirectorForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:25:40.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CustomerForm.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\CustomerForm.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Forms\\CustomerForm.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\CustomerForm.cs",
+              "RelativeToolTip": "SewingProduction\\Forms\\CustomerForm.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAtwDAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:27:29.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "OrdersListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\OrdersListForm.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Forms\\OrdersListForm.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\OrdersListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "SewingProduction\\Forms\\OrdersListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:42:36.876Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ProductsListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\ProductsListForm.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Forms\\ProductsListForm.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\ProductsListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "SewingProduction\\Forms\\ProductsListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:42:35.251Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ProductEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\ProductEditForm.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Forms\\ProductEditForm.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\ProductEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "SewingProduction\\Forms\\ProductEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:42:32.828Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ManagerForm.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\ManagerForm.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Forms\\ManagerForm.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\ManagerForm.cs",
+              "RelativeToolTip": "SewingProduction\\Forms\\ManagerForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:13:25.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ProductConstructorForm.cs",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\ProductConstructorForm.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Forms\\ProductConstructorForm.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\ProductConstructorForm.cs",
+              "RelativeToolTip": "SewingProduction\\Forms\\ProductConstructorForm.cs",
+              "ViewState": "AgIAANcBAAAAAAAAAAAAAOcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:33:46.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProductConstructorForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\ProductConstructorForm.cs",
+              "RelativeDocumentMoniker": "SewingProduction\\Forms\\ProductConstructorForm.cs",
+              "ToolTip": "C:\\Users\\vladklm\\Desktop\\SEWINGDEMOKL\\SewingProduction\\Forms\\ProductConstructorForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "SewingProduction\\Forms\\ProductConstructorForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T12:33:44.692Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
